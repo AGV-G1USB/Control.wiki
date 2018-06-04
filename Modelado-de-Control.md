@@ -25,3 +25,12 @@ Para obtener el valor de la resistencia de armadura, se hizo uso de la fuente de
 ![](https://github.com/AGV-G1USB/Control/blob/master/grafico%20aproximaci%C3%B3n%20lineal%20de%20la%20resistencia%20de%20armadura%20(Motor%201).png)
 
 ![](https://github.com/AGV-G1USB/Control/blob/master/grafico%20aproximaci%C3%B3n%20lineal%20de%20la%20resistencia%20de%20armadura%20(Motor%202).png)
+
+El valor de la resistencia de armadura para ambos motores está dado por la pendiente de las rectas que se muestran en la **_Figura 2_** y **_Figura 3_**.
+
+R1=1.617Ω     y      R2=1.619Ω  
+
+### Inductancia de acople:
+El valor de la inductancia de acople se obtuvo con una medición directa con instrumentos de medición cedidos por el laboratorio.
+
+L1=249µH     y      L2=243µH 
