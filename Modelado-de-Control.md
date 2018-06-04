@@ -55,3 +55,5 @@ A partir de la ecuación anterior se construyeron las siguientes tablas para cad
 
 **_Tabla 4. Parámetros para calcular Kv del motor 2_**
 
+Se realizó una aproximación lineal entre la fem y la velocidad angular se obtuvieron las siguientes gráficas.
+
