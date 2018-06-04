@@ -57,3 +57,22 @@ A partir de la ecuación anterior se construyeron las siguientes tablas para cad
 
 Se realizó una aproximación lineal entre la fem y la velocidad angular se obtuvieron las siguientes gráficas.
 
+
+
+La pendiente de ambas rectas es el valor de la constante de proporción Kv de cada motor.
+
+Kv1=0.2121    y      Kv2=0.2304
+
+### Inercia total del sistema:
+De los datos del fabricante de los motores, se obtuvo el valor de la inercia nominal. El valor total de la inercia es:
+
+
+Se puede observar que es este valor es despreciable comparado con otros parámetros de la función de transferencia.
+
+
+### Fricción viscosa:
+Despreciando la inercia y despejando la fricción viscosa de la función de transferencia se tiene que:
+
+
+Con esta ecuación se realizaron cálculos para cada voltaje de entrada y se realizó el promedio de los resultados para obtener así el valor de Bm.
+
