@@ -57,11 +57,14 @@ A partir de la ecuación anterior se construyeron las siguientes tablas para cad
 
 Se realizó una aproximación lineal entre la fem y la velocidad angular se obtuvieron las siguientes gráficas.
 
+Figura 4
+
+Figura 5
 
 
 La pendiente de ambas rectas es el valor de la constante de proporción Kv de cada motor.
 
-Kv1=0.2121    y      Kv2=0.2304
+K_v1=0.2121    y      K_v2=0.2304
 
 ### Inercia total del sistema:
 De los datos del fabricante de los motores, se obtuvo el valor de la inercia nominal. El valor total de la inercia es:
@@ -75,4 +78,36 @@ Despreciando la inercia y despejando la fricción viscosa de la función de tran
 
 
 Con esta ecuación se realizaron cálculos para cada voltaje de entrada y se realizó el promedio de los resultados para obtener así el valor de Bm.
+
+![](https://github.com/AGV-G1USB/Control/blob/master/Tabla%20Fricci%C3%B3n%20viscosa%20del%20motor%201.png)
+
+![](https://github.com/AGV-G1USB/Control/blob/master/Tabla%20Fricci%C3%B3n%20viscosa%20del%20motor%202.png)
+
+Con todos los resultados obtenidos para cada uno de los motores, se tienen las siguientes funciones de transferencia:
+
+Para el motor 1:
+
+
+Para el motor 2:
+
+Para cada una de estas funciones de transferencia se realizaron gráficas que permiten observar el comportamiento de los respectivos sistemas, utilizando como entrada un escalón unitario.
+
+
+### Configuración de los PWM:
+
+Para suministrar voltaje al motor, se hizo uso del microcontrolador y del driver L293D. Este driver puede entregar hasta 5V, mientras que el ciclo de trabajo del PWM es entregado por el microcontrolador. 
+El driver cuenta con un habilitador (Enable) que consta de un bit e indica cuál debe ser la dirección de giro de los motores. El estado del bit es editado dentro del microcontrolador. Por lo tanto, cuando el bit tiene un valor bajo lógico, el motor debe girar hacia adelante (La dirección se define por la posición vehículo), y si el bit tiene un valor lógico alto, el motor debe girar hacia atrás o en retroceso.
+
+El habilitador define la referencia del PWM. Esta referencia se debe conocer para poder realizar modificaciones en el ancho de pulso (Duty).
+
+Para trabajar de una manera óptima, se fijó el período del PWM a 1ms. A esta frecuencia [1Khz] los motores tienen un buen comportamiento.
+
+Debido a que los motores que se utilizan en el vehículo asimilan un máximo de 3V, el ancho de pulso en estado alto no debe sobrepasar el 60% del período del PWM, ya que el voltaje que pueden suministrar los drivers es de 5V (El 60% de 5V equivale a 3V).
+
+Para editar el porcentaje del ancho de pulso en el PWM existe una función en Processor Expert que recibe como parámetros la cantidad de micro-segundos que se desean introducir. Esta función se llama “setDutyUS()”.
+
+Esta función, naturalmente, introduce tiempo al ancho de pulso en estado bajo, pero como se trabajó con voltajes de referencia (Habilitadores), el PWM se puede invertir. Es decir, si el motor al cual se le suministra el voltaje con el PWM tiene el habilitador en estado bajo (0), la función introduce tiempo al estado bajo del PWM. En el caso contrario, si el habilitador está en estado alto (1), la función introduce tiempo al estado alto del PWM.
+
+Una vez entendido este proceso, se realizaron las siguientes tablas para cada motor. 
+
 
