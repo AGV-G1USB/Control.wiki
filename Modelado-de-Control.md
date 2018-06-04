@@ -7,3 +7,21 @@ Para que el vehículo se comporte de la manera deseada, se debe controlar este c
 La función de transferencia correspondiente viene dada como:
 
 ![](https://github.com/AGV-G1USB/Control/blob/master/Funcion%20de%20transferencia.png)
+
+## **Modelo de cada uno de los parámetros**:
+
+### Resistencia de armadura:
+Para obtener el valor de la resistencia de armadura, se hizo uso de la fuente de voltaje directo del laboratorio que cuenta con un medidor de corriente. Tomando en cuenta que la inductancia del motor se comporta como un corto circuito después de un tiempo de operación, se aplicó una serie de voltajes con valor bajo para que el motor no se moviera y se midió la corriente consumida. Por ley de ohm se obtuvo la resistencia de armadura. 
+
+![](https://github.com/AGV-G1USB/Control/blob/master/medidas%20para%20la%20resistencia%20de%20armadura%20del%20motor%201.png)
+
+**_Tabla 1. Mediciones para calcular la resistencia de armadura del motor 1_**
+
+
+![](https://github.com/AGV-G1USB/Control/blob/master/medidas%20para%20la%20resistencia%20de%20armadura%20del%20motor%202.png)
+
+**_Tabla 2. Mediciones para calcular la resistencia de armadura del motor 2_**
+
+![](https://github.com/AGV-G1USB/Control/blob/master/grafico%20aproximaci%C3%B3n%20lineal%20de%20la%20resistencia%20de%20armadura%20(Motor%201).png)
+
+![](https://github.com/AGV-G1USB/Control/blob/master/grafico%20aproximaci%C3%B3n%20lineal%20de%20la%20resistencia%20de%20armadura%20(Motor%202).png)
