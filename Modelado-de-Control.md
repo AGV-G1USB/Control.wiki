@@ -34,3 +34,24 @@ R1=1.617Ω     y      R2=1.619Ω
 El valor de la inductancia de acople se obtuvo con una medición directa con instrumentos de medición cedidos por el laboratorio.
 
 L1=249µH     y      L2=243µH 
+
+### Constante de proporcionalidad Kv=Ki:
+Realizando el recorrido de la malla en el circuito planteado en la **_Figura 1_**, asumiendo la inductancia de acople como un corto circuito, se obtiene que:
+
+_fem=Vm-(Im∙Ra)_
+
+Y se conoce que la _fem_ es proporcional a la velocidad angular.
+
+Por su parte, la velocidad angular se obtuvo aplicando voltajes al motor y contando las vueltas de la rueda por minuto, esto es un valor de frecuencia en [Rpm]. Por lo tanto, se realizó la conversión de unidades correspondientes para tener el valor de dicha frecuencia en [rad/s].
+
+A partir de la ecuación anterior se construyeron las siguientes tablas para cada uno de los motores
+
+
+![](https://github.com/AGV-G1USB/Control/blob/master/Tabla%20Par%C3%A1metros%20para%20calcular%20Kv%20del%20motor%201.png)
+
+**_Tabla 3. Parámetros para calcular Kv del motor 1_**
+
+![](https://github.com/AGV-G1USB/Control/blob/master/Tabla%20Par%C3%A1metros%20para%20calcular%20Kv%20del%20motor%202.png)
+
+**_Tabla 4. Parámetros para calcular Kv del motor 2_**
+
