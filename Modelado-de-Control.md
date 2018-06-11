@@ -8,7 +8,7 @@ La función de transferencia correspondiente viene dada como:
 
 ![](https://github.com/AGV-G1USB/Control/blob/master/Funcion%20de%20transferencia.png)
 
-## **Modelo de cada uno de los parámetros**:
+## **Modelo de cada uno de los parámetros:**
 
 ### Resistencia de armadura:
 Para obtener el valor de la resistencia de armadura, se hizo uso de la fuente de voltaje directo del laboratorio que cuenta con un medidor de corriente. Tomando en cuenta que la inductancia del motor se comporta como un corto circuito después de un tiempo de operación, se aplicó una serie de voltajes con valor bajo para que el motor no se moviera y se midió la corriente consumida. Por ley de ohm se obtuvo la resistencia de armadura. 
@@ -97,11 +97,17 @@ Para el motor 2:
 
 Para cada una de estas funciones de transferencia se realizaron gráficas que permiten observar el comportamiento de los respectivos sistemas, utilizando como entrada un escalón unitario.
 
+![](https://github.com/AGV-G1USB/Control/blob/master/Respuesta%20al%20escal%C3%B3n%20del%20sistema%20modelado%20para%20el%20motor%201.png)
 
-### Configuración de los PWM:
+![](https://github.com/AGV-G1USB/Control/blob/master/Respuesta%20al%20escal%C3%B3n%20del%20sistema%20modelado%20para%20el%20motor%202.png)
+
+### ***Configuración de los PWM:***
 
 Para suministrar voltaje al motor, se hizo uso del microcontrolador y del driver L293D. Este driver puede entregar hasta 5V, mientras que el ciclo de trabajo del PWM es entregado por el microcontrolador. 
+
 El driver cuenta con un habilitador (Enable) que consta de un bit e indica cuál debe ser la dirección de giro de los motores. El estado del bit es editado dentro del microcontrolador. Por lo tanto, cuando el bit tiene un valor bajo lógico, el motor debe girar hacia adelante (La dirección se define por la posición vehículo), y si el bit tiene un valor lógico alto, el motor debe girar hacia atrás o en retroceso.
+
+![](https://github.com/AGV-G1USB/Control/blob/master/Figura%20del%20PWM%20al%2050%25.png)
 
 El habilitador define la referencia del PWM. Esta referencia se debe conocer para poder realizar modificaciones en el ancho de pulso (Duty).
 
