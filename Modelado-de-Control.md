@@ -38,7 +38,7 @@ L1=249µH     y      L2=243µH
 ### Constante de proporcionalidad Kv=Ki:
 Realizando el recorrido de la malla en el circuito planteado en la **_Figura 1_**, asumiendo la inductancia de acople como un corto circuito, se obtiene que:
 
-_fem=Vm-(Im∙Ra)_
+![ecuacion fem](https://github.com/AGV-G1USB/Control/blob/master/ecuacion%20de%20fem.png)
 
 Y se conoce que la _fem_ es proporcional a la velocidad angular.
 
@@ -57,18 +57,19 @@ A partir de la ecuación anterior se construyeron las siguientes tablas para cad
 
 Se realizó una aproximación lineal entre la fem y la velocidad angular se obtuvieron las siguientes gráficas.
 
-Figura 4
+![constante proporción Kv Motor rojo](https://github.com/AGV-G1USB/Control/blob/master/Grafico%20Aproximaci%C3%B3n%20lineal%20de%20la%20constante%20proporci%C3%B3n%20Kv%20(Motor%201).png)
 
-Figura 5
+![constante proporción Kv Motor verde](https://github.com/AGV-G1USB/Control/blob/master/Grafico%20Aproximaci%C3%B3n%20lineal%20de%20la%20constante%20proporci%C3%B3n%20Kv%20(Motor%202).png)
 
 
 La pendiente de ambas rectas es el valor de la constante de proporción Kv de cada motor.
 
-K_v1=0.2121    y      K_v2=0.2304
+![constante Kv de cada motor](https://github.com/AGV-G1USB/Control/blob/master/constante%20de%20proporci%C3%B3n%20Kv%20de%20cada%20motor.png)
 
 ### Inercia total del sistema:
 De los datos del fabricante de los motores, se obtuvo el valor de la inercia nominal. El valor total de la inercia es:
 
+![valor inercia](https://github.com/AGV-G1USB/Control/blob/master/Valor%20de%20la%20inercia.png)
 
 Se puede observar que es este valor es despreciable comparado con otros parámetros de la función de transferencia.
 
@@ -76,6 +77,7 @@ Se puede observar que es este valor es despreciable comparado con otros parámet
 ### Fricción viscosa:
 Despreciando la inercia y despejando la fricción viscosa de la función de transferencia se tiene que:
 
+![friccion viscosa](https://github.com/AGV-G1USB/Control/blob/master/Friccion%20viscosa.png)
 
 Con esta ecuación se realizaron cálculos para cada voltaje de entrada y se realizó el promedio de los resultados para obtener así el valor de Bm.
 
@@ -87,8 +89,11 @@ Con todos los resultados obtenidos para cada uno de los motores, se tienen las s
 
 Para el motor 1:
 
+![](https://github.com/AGV-G1USB/Control/blob/master/Funcion%20de%20transferencia%20motor%201.png)
 
 Para el motor 2:
+
+![](https://github.com/AGV-G1USB/Control/blob/master/Funcion%20de%20transferencia%20motor%202.png)
 
 Para cada una de estas funciones de transferencia se realizaron gráficas que permiten observar el comportamiento de los respectivos sistemas, utilizando como entrada un escalón unitario.
 
