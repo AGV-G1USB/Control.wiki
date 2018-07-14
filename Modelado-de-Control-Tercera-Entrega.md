@@ -50,3 +50,5 @@ Si se desea ir hacia adelante, el control dominante en este caso sería la dista
 
 ###
 Los PWM no están limitados, ya que se está trabajando entre 40% y 75% de PWM y con el control implementado estos valores no se sobrepasan.
+
+[Regresar a la página anterior](https://github.com/AGV-G1USB/Control/wiki)
