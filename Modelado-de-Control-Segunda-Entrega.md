@@ -79,7 +79,9 @@ El código implementado para que el carro se dirigiera hacia adelante y hacia la
         bluetoothS.write(com.encode())
    ...
 ```
-De forma similar se realizó para los demás movimientos
+De forma similar se realizó para los demás movimientos.
+
+[Código implementado en la segunda entrega](https://github.com/AGV-G1USB/Firmware/tree/master/Segunda%20entrega)
 
 
 [Regresar a la página anterior](https://github.com/AGV-G1USB/Control/wiki)
