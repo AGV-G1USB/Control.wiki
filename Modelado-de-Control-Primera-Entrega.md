@@ -131,4 +131,52 @@ Con estas tablas se construyeron funciones para simular un control proporcional 
 ![](https://github.com/AGV-G1USB/Control/blob/master/L%C3%ADnea%20de%20tendencia%20del%20control%20proporcional%20(Motor%202%20hacia%20adelante).PNG)
 ![](https://github.com/AGV-G1USB/Control/blob/master/L%C3%ADnea%20de%20tendencia%20del%20control%20proporcional%20(Motor%202%20hacia%20atras).PNG)
 
+
+La implementación del control se realizó en CodeWarrior:
+``` C
+void control(int mx, int dist){
+	
+	int looking = 0, mxRef = 40, kp = 9, error = 0, front = 0; 
+	int error_ANT;
+	int PWM_MAX=750;
+	int PWM_MIN=250;
+	int PWM_init = 500, PWM = 0;
+	
+	error = kp*(mxRef-mx);
+	PWM = PWM_init + error;
+	if(front == 1){
+		movSharp(dist);
+		front=0;
+		return;
+	}
+	if(mx != 0 && front == 0){
+		if(error<-5 || error>5){
+			if(PWM<PWM_MIN){
+				PWM = PWM_MIN;
+			}
+			if(PWM>PWM_MAX){
+				PWM = PWM_MAX;
+			}
+			error_ANT = error;
+			Bit2_PutVal(0);	
+			Bit1_PutVal(0);
+			PWM1_SetDutyUS(550);
+			PWM2_SetDutyUS(PWM);
+			return;
+		}else{
+			front=1;
+			return;
+		}
+	}else{
+		if(error_ANT < 0){
+			looking = 0;
+		}else{
+			looking = 1;
+		}
+		lookingMove(looking);
+	}
+}
+```
+
+
 [Regresar a la página anterior](https://github.com/AGV-G1USB/Control/wiki)
