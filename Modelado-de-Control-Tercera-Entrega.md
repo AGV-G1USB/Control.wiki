@@ -16,11 +16,11 @@ Al tener estos valores, se procede a indicar los PWM, las direcciones y las dist
 
 ### Para ir hacia adelante
 
-Se tiene un rango de 14º, desde -7º hasta 7º, para que el carro se dirija hacia adelante y las direcciones de las dos ruedas se coloca en cero, es decir, el bit se asigna en cero, para que estas giren hacia adelante. Luego, se fija el valor de bit = 1 para controlar la distancia a la que se encontrará el carro. Por último, se guardan los valores de los PWM y dirección, para mandarlos vía Bluetooth hacia el CodeWarrior.
+Se tiene un rango de 14º, desde -7º hasta 7º, para que el carro se dirija hacia adelante y las direcciones de las dos ruedas se coloca en cero, es decir, el bit se asigna en cero, para que estas giren hacia adelante. Luego, se fija el estado de control que se desea para la próxima ejecución. Por último, se guardan los valores de los PWM y dirección, para mandarlos vía Bluetooth hacia el CodeWarrior.
 
 ### Para ir hacia la izquierda
 
-El ángulo en este caso debe ser mayor o igual a 10º, por lo que al PWM de la derecha se le suma el valor obtenido por el controlador y al PWM de la izquierda se le resta dicho valor. A su vez, la dirección de la rueda derecha se debe colocar en cero y la izquierda en 1, se colocan con valores distintos para que esta cruce hacia la dirección deseada
+El ángulo en este caso debe ser mayor o igual a 10º, por lo que al PWM de la derecha se le suma el valor obtenido por el controlador y al PWM de la izquierda se le resta dicho valor. A su vez, la dirección de la rueda derecha se debe colocar en 0 y la izquierda en 1, se colocan con valores distintos para que esta cruce hacia la dirección deseada
 ``` Python
             pwm1 = pwm1 + pwmDif
             pwm2 = pwm2 - pwmDif
@@ -29,5 +29,18 @@ El ángulo en este caso debe ser mayor o igual a 10º, por lo que al PWM de la d
 ```
 ### Para ir hacia la derecha
 
-Solo llegará el PWN al COdeWarrior
-Letra pwm dirección pwm dirección. 4 digitos de interés y una cabecera
+El ángulo en este caso debe ser menor o igual a -10º, por lo que al PWM de la derecha se le resta el valor obtenido por el controlador y al PWM de la izquierda se le suma dicho valor. A su vez, la dirección de la rueda derecha se debe colocar en 1 y la izquierda en 0, se colocan con valores distintos para que esta cruce hacia la dirección deseada
+``` Python
+            pwm1 = pwm1 - pwmDif
+            pwm2 = pwm2 + pwmDif
+            direction1 = 1
+            direction2 = 0     
+```
+### Uso del bit
+
+Se tienen dos estados de control (1 y 0), uno para calcular la distancia y otro para calcular el ángulo. 
+
+Si se desea ir hacia adelante, el control dominante en este caso sería la distancia, _bit_ en "cero", por lo que cuando el carro alcance un punto crítico en la distancia, es decir, un punto en el cual deba cambiar de dirección, este _bit_ cambie su estado a "uno" y se ejecute el control del ángulo.
+
+
+
