@@ -1,1 +1,1 @@
-3
+En esta última etapa, se diseñó un controlador KD
