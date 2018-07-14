@@ -6,6 +6,10 @@ El primer vector que se creó fue el vector director del robot, el cual tiene su
 
 A partir de los vectores anteriores, se halló el ángulo existente entre ellos, valor que será la referencia para implementar el control, así compensar la alineación del carro para ir a punto del objetivo.
 
+``` Python
+errorTetha = vCar.angle_to(vPoint)
+```
+
 Para compensar la referencia, se utiliza el controlador PD, al tener el angulo calculado anteriormente, este se multiplica por una ganancia Kp, a este término de le suma la diferencia entre la referencia del ángulo obtenido para el punto en ese instante menos el ángulo obtenido en el punto anterior de la trayectoria, multiplicado por la ganancia Kd
 ``` Python
 errorTetha*kp + abs(errorTetha-errorAnt)*kd
@@ -42,5 +46,7 @@ Se tienen dos estados de control (1 y 0), uno para calcular la distancia y otro 
 
 Si se desea ir hacia adelante, el control dominante en este caso sería la distancia, _bit_ en "cero", por lo que cuando el carro alcance un punto crítico en la distancia, es decir, un punto en el cual deba cambiar de dirección, este _bit_ cambie su estado a "uno" y se ejecute el control del ángulo.
 
+![bit](https://github.com/AGV-G1USB/Control/blob/master/Descripcion%20de%20la%20variable%20Bit.PNG)
 
-
+###
+Los PWM no están limitados, ya que se está trabajando entre 40% y 75% de PWM y con el control implementado estos valores no se sobrepasan.
