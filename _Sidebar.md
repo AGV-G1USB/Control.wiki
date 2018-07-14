@@ -4,5 +4,5 @@ Diseño del control
 * [Modelado de Control Tercera Entrega](https://github.com/AGV-G1USB/Control/wiki/Modelado-de-Control-Tercera-Entrega)
 
 Planificación de trayectorias
-* [Algoritmo A star](https://github.com/AGV-G1USB/Control/wiki/Planificaci%C3%B3n-de-trayectorias)
+* [Algoritmo A star](https://github.com/AGV-G1USB/MotionPlanning/wiki/Algoritmo-A-Star)
 
