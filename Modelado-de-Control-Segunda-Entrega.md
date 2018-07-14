@@ -13,3 +13,29 @@ Se utilizaron las siguientes letras para indicarle al robot hacia dónde dirigir
 * s - atrás.
 * d - derecha.
 * w - adelante.
+Y se utilizó el espacio para indicarle que se detuviera.
+
+El código implementado para que el carro se dirigiera hacia adelante y hacia la derecha fue el siguiente
+
+```Python
+   ... 
+   if key == "w":
+        pwm1 = 550
+        pwm2 = 507
+        direction1 = 0         # Se indica que la rueda derecha deben girar hacia adelante.
+        direction2 = 0         # Se indica que la rueda izquierda deben girar hacia adelante.
+        com = communication(pwm1, pwm2, direction1, direction2)
+        print("Adelante")
+        bluetoothS.write(com.encode())
+
+    if key == "d":
+        pwm1 = 500
+        pwm2 = 357
+        direction1 = 1         # Se indica que la rueda derecha deben girar hacia atrás.    
+        direction2 = 0         # Se indica que la rueda izquierda deben girar hacia adelante.  
+        com = communication(pwm1, pwm2, direction1, direction2)
+        print("Derecha")
+        bluetoothS.write(com.encode())
+   ...
+```
+De forma similar se realizó para los demás movimientos
