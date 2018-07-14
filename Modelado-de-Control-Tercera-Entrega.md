@@ -16,7 +16,18 @@ Al tener estos valores, se procede a indicar los PWM, las direcciones y las dist
 
 ### Para ir hacia adelante
 
-Se tiene un rango de 14º, desde -7º hasta 7º, para que el carro se dirija hacia adelante
+Se tiene un rango de 14º, desde -7º hasta 7º, para que el carro se dirija hacia adelante y las direcciones de las dos ruedas se coloca en cero, es decir, el bit se asigna en cero, para que estas giren hacia adelante. Luego, se fija el valor de bit = 1 para controlar la distancia a la que se encontrará el carro. Por último, se guardan los valores de los PWM y dirección, para mandarlos vía Bluetooth hacia el CodeWarrior.
+
+### Para ir hacia la izquierda
+
+El ángulo en este caso debe ser mayor o igual a 10º, por lo que al PWM de la derecha se le suma el valor obtenido por el controlador y al PWM de la izquierda se le resta dicho valor. A su vez, la dirección de la rueda derecha se debe colocar en cero y la izquierda en 1, se colocan con valores distintos para que esta cruce hacia la dirección deseada
+``` Python
+            pwm1 = pwm1 + pwmDif
+            pwm2 = pwm2 - pwmDif
+            direction1 = 0
+            direction2 = 1     
+```
+### Para ir hacia la derecha
 
 Solo llegará el PWN al COdeWarrior
 Letra pwm dirección pwm dirección. 4 digitos de interés y una cabecera
