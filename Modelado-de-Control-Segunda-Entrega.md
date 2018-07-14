@@ -39,3 +39,6 @@ El código implementado para que el carro se dirigiera hacia adelante y hacia la
    ...
 ```
 De forma similar se realizó para los demás movimientos
+
+
+[Regresar a la página anterior](https://github.com/AGV-G1USB/Control/wiki)
