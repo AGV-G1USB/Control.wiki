@@ -132,7 +132,7 @@ Con estas tablas se construyeron funciones para simular un control proporcional 
 ![](https://github.com/AGV-G1USB/Control/blob/master/L%C3%ADnea%20de%20tendencia%20del%20control%20proporcional%20(Motor%202%20hacia%20atras).PNG)
 
 
-La implementación del control se realizó en CodeWarrior:
+La [implementación del control](https://github.com/AGV-G1USB/Firmware/tree/master/Primera%20entrega) se realizó en CodeWarrior, a continuación se muestra una parte del código realizado:
 ``` C
 void control(int mx, int dist){
 	
