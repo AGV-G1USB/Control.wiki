@@ -121,4 +121,4 @@ Esta función, naturalmente, introduce tiempo al ancho de pulso en estado bajo, 
 
 Una vez entendido este proceso, se realizaron las siguientes tablas para cada motor. 
 
-
+[Regresar a la página anterior](https://github.com/AGV-G1USB/Control/wiki)
