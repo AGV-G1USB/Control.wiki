@@ -121,4 +121,14 @@ Esta función, naturalmente, introduce tiempo al ancho de pulso en estado bajo, 
 
 Una vez entendido este proceso, se realizaron las siguientes tablas para cada motor. 
 
+![PWM1](https://github.com/AGV-G1USB/Control/blob/master/Control%20PWM%20para%20el%20motor%201.PNG)
+![PWM2](https://github.com/AGV-G1USB/Control/blob/master/Control%20PWM%20para%20el%20motor%202.PNG)
+
+Con estas tablas se construyeron funciones para simular un control proporcional cuya entrada es la velocidad angular y su salida es el voltaje que se debe suministrar a los motores. 
+
+![](https://github.com/AGV-G1USB/Control/blob/master/L%C3%ADnea%20de%20tendencia%20del%20control%20proporcional%20(Motor%201%20hacia%20adelante).PNG)
+![](https://github.com/AGV-G1USB/Control/blob/master/L%C3%ADnea%20de%20tendencia%20del%20control%20proporcional%20(Motor%201%20hacia%20atras).PNG)
+![](https://github.com/AGV-G1USB/Control/blob/master/L%C3%ADnea%20de%20tendencia%20del%20control%20proporcional%20(Motor%202%20hacia%20adelante).PNG)
+![](https://github.com/AGV-G1USB/Control/blob/master/L%C3%ADnea%20de%20tendencia%20del%20control%20proporcional%20(Motor%202%20hacia%20atras).PNG)
+
 [Regresar a la página anterior](https://github.com/AGV-G1USB/Control/wiki)
